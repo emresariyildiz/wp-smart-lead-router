@@ -2,8 +2,10 @@
 /**
  * Plugin Name: WP Smart Lead Router
  * Description: Captures WordPress leads and routes qualified submissions to CRM webhooks.
+ * Plugin URI: https://www.yellowstardesign.com/
  * Version: 1.0.0
  * Author: Emre Sariyildiz
+ * Author URI: https://www.yellowstardesign.com/
  * License: MIT
  * Text Domain: wp-smart-lead-router
  */

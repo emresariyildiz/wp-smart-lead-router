@@ -1,6 +1,6 @@
 # WP Smart Lead Router
 
-A WordPress plugin that receives form submissions, validates the payload, stores a lightweight lead record, and forwards qualified leads to a CRM or automation webhook.
+A professional Yellow Star Design WordPress plugin that receives form submissions, validates the payload, stores a lightweight lead record, and forwards qualified leads to a CRM or automation webhook.
 
 ## Highlights
 
@@ -31,6 +31,13 @@ Example payload:
 1. Copy this folder into `wp-content/plugins/`.
 2. Activate `WP Smart Lead Router`.
 3. Go to `Settings > Lead Router` and configure your webhook.
+
+## Support
+
+Professional support and integration help are available through Yellow Star Design.
+
+- Website: https://www.yellowstardesign.com/
+- Support email: emre@yellowstardesign.com
 
 ## Roadmap
 

@@ -1,6 +1,6 @@
 {
   "name": "emresariyildiz/wp-smart-lead-router",
-  "description": "WordPress lead routing plugin with REST intake and webhook delivery.",
+  "description": "Yellow Star Design WordPress lead routing plugin with REST intake and webhook delivery.",
   "type": "wordpress-plugin",
   "license": "MIT",
   "autoload": {
