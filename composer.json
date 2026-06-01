@@ -1,0 +1,14 @@
+{
+  "name": "emresariyildiz/wp-smart-lead-router",
+  "description": "WordPress lead routing plugin with REST intake and webhook delivery.",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Emre\\LeadRouter\\": "includes/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  }
+}
